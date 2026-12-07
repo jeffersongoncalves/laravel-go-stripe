@@ -2,6 +2,10 @@
 
 # Laravel Go Stripe
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-stripe?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-stripe/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-stripe/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-stripe/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-stripe?style=flat-square)](LICENSE.md)
+
 [Stripe](https://stripe.com/docs/api) API client for [Laravel for Go](https://go.laravel.com): customers, subscriptions, products, prices, Checkout sessions, billing portal, invoices, payment intents, events, and webhook signature verification.
 
 Go port of [jeffersongoncalves/laravel-stripe](https://github.com/jeffersongoncalves/laravel-stripe).
